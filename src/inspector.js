@@ -11,34 +11,50 @@ async function walk(dir, base, out, depth = 0) {
     if (SKIP.has(e.name)) continue;
     const full = path.join(dir, e.name);
     if (e.isDirectory()) await walk(full, base, out, depth + 1);
-    else if (/\.(?:md|mjs|json|js|ts|txt)$/.test(e.name)) out.push(path.relative(base, full));
+    else if ([".md", ".mjs", ".json", ".js", ".ts", ".txt"].some(ext => e.name.endsWith(ext))) out.push(path.relative(base, full));
   }
   return out;
 }
 
 export function extractReadmeCommands(readme) {
   const cmds = new Set();
-  for (const m of readme.matchAll(/\bnpm[ \t]+run[ \t]+([A-Za-z][\w:-]*)/g)) cmds.add(m[1]);
-  for (const m of readme.matchAll(/\bnpm[ \t]+([A-Za-z][\w:-]*)/g)) {
-    if (!["install", "ci", "init", "exec", "run"].includes(m[1])) cmds.add(m[1]);
+  const words = String(readme).split(/[^A-Za-z0-9:_-]+/).filter(Boolean);
+  for (let i = 0; i < words.length; i += 1) {
+    if (words[i] !== "npm" || i + 1 >= words.length) continue;
+    const next = words[i + 1];
+    if (next === "run" && i + 2 < words.length) cmds.add(words[i + 2]);
+    else if (!["install", "ci", "init", "exec", "run"].includes(next)) cmds.add(next);
   }
   return [...cmds].sort((a, b) => a.localeCompare(b));
 }
 
 export function extractLinks(readme) {
   const links = [];
-  for (const m of readme.matchAll(/\[[^\]\n]*\]\(([^)\s]+)\)/g)) links.push(m[1]);
+  const text = String(readme);
+  let index = 0;
+  while (index < text.length) {
+    const open = text.indexOf("](", index);
+    if (open < 0) break;
+    const close = text.indexOf(")", open + 2);
+    if (close < 0) break;
+    const link = text.slice(open + 2, close).trim().split(/\s+/)[0];
+    if (link) links.push(link);
+    index = close + 1;
+  }
   return links;
 }
 
 export function extractScriptFileRefs(scriptCommand) {
   if (typeof scriptCommand !== "string") return [];
   const refs = new Set();
-  for (const token of scriptCommand.match(/"[^"]*"|'[^']*'|[^\s;&|<>]+/g) || []) {
-    const ref = token.replace(/^['"]|['"]$/g, "");
-    if (/^[-/]|[:=*$?{}\[\]]/.test(ref) || ref.split("/").includes("node_modules")) continue;
+  const extensions = [".jsx", ".tsx", ".mjs", ".cjs", ".mts", ".cts", ".js", ".ts", ".bash", ".sh", ".py"];
+  for (const rawToken of scriptCommand.split(/[\s;&|<>]+/).filter(Boolean)) {
+    const ref = rawToken.replace(/^['"]+|['"]+$/g, "");
+    if (!ref || ref.startsWith("-") || ref.startsWith("/")) continue;
+    if ([":", "=", "*", "$", "?", "{", "}", "[", "]"].some(ch => ref.includes(ch))) continue;
+    if (ref.split("/").includes("node_modules")) continue;
     if (path.normalize(ref).startsWith(`..${path.sep}`)) continue;
-    if (/\.(?:jsx|tsx|mjs|cjs|mts|cts|js|ts|bash|sh|py)$/i.test(ref)) refs.add(ref);
+    if (extensions.some(ext => ref.toLowerCase().endsWith(ext))) refs.add(ref);
   }
   return [...refs];
 }
@@ -69,7 +85,7 @@ export async function inspectProject(targetDir) {
   }
 
   for (const link of extractLinks(readme)) {
-    if (/^(?:https?|mailto):|^#/.test(link)) continue;
+    if (link.startsWith("http:") || link.startsWith("https:") || link.startsWith("mailto:") || link.startsWith("#")) continue;
     const clean = link.split("#")[0];
     const target = clean ? await stat(path.join(targetDir, clean)).catch(() => null) : null;
     if (clean && !target)

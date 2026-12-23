@@ -53,7 +53,7 @@ export async function runRound({ app, inspectTool, targetDir, runsDir, state }) 
   return next;
 }
 
-export async function patrol({ targetDir, runsDir, intervalMs = 15 * 60 * 1000, maxRounds = Infinity, resume = false, log = console.log }) {
+export async function patrol({ targetDir, runsDir, intervalMs = 15 * 60 * 1000, maxRounds = Infinity, resume = false, log = (...args) => console.log(...args) }) {
   await mkdir(runsDir, { recursive: true });
   const safeIntervalMs = Number.isFinite(intervalMs) && intervalMs > 0 ? Math.min(intervalMs, 2147483647) : 15 * 60 * 1000;
   const safeMaxRounds = maxRounds === Infinity || (Number.isFinite(maxRounds) && maxRounds > 0) ? maxRounds : Infinity;
