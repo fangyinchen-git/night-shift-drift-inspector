@@ -26,7 +26,7 @@ export async function reviewWithOllama(inspection, round, { host = "http://127.0
   });
   if (!res.ok) throw new Error(`ollama HTTP ${res.status}`);
   const data = await res.json();
-  if (!data.response?.trim()) throw new Error("ollama empty response");
+  if (typeof data?.response !== "string" || !data.response.trim()) throw new Error("ollama empty response");
   return `# Morning report — round ${round}\n\n${data.response.trim()}\n\n_Reviewer mode: Ollama ${model}._\n`;
 }
 

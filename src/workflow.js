@@ -44,7 +44,7 @@ export async function runRound({ app, inspectTool, targetDir, runsDir, state }) 
   const entry = {
     round, startedAt, finishedAt, target: targetDir,
     summary: inspection.summary, findings: inspection.findings.length,
-    inspectorRunId: inspectorRun.id, reviewerRunId: reviewerRun.id,
+    inspectorRunId: inspectorRun?.id ?? null, reviewerRunId: reviewerRun?.id ?? null,
     reportFile: `morning-report-round-${round}.md`,
   };
   await appendFile(path.join(runsDir, "rounds.jsonl"), JSON.stringify(entry) + "\n");

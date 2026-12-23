@@ -11,7 +11,7 @@ async function walk(dir, base, out, depth = 0) {
     if (SKIP.has(e.name)) continue;
     const full = path.join(dir, e.name);
     if (e.isDirectory()) await walk(full, base, out, depth + 1);
-    else if (/\.(md|js|mjs|ts|json|txt)$/.test(e.name)) out.push(path.relative(base, full));
+    else if (/\.(?:md|mjs|json|js|ts|txt)$/.test(e.name)) out.push(path.relative(base, full));
   }
   return out;
 }
@@ -38,7 +38,7 @@ export function extractScriptFileRefs(scriptCommand) {
     const ref = token.replace(/^['"]|['"]$/g, "");
     if (/^[-/]|[:=*$?{}\[\]]/.test(ref) || ref.split("/").includes("node_modules")) continue;
     if (path.normalize(ref).startsWith(`..${path.sep}`)) continue;
-    if (/\.(?:[cm]?[jt]s|jsx|tsx|sh|bash|py)$/i.test(ref)) refs.add(ref);
+    if (/\.(?:jsx|tsx|mjs|cjs|mts|cts|js|ts|bash|sh|py)$/i.test(ref)) refs.add(ref);
   }
   return [...refs];
 }
@@ -69,7 +69,7 @@ export async function inspectProject(targetDir) {
   }
 
   for (const link of extractLinks(readme)) {
-    if (/^(https?:|mailto:|#)/.test(link)) continue;
+    if (/^(?:https?|mailto):|^#/.test(link)) continue;
     const clean = link.split("#")[0];
     const target = clean ? await stat(path.join(targetDir, clean)).catch(() => null) : null;
     if (clean && !target)

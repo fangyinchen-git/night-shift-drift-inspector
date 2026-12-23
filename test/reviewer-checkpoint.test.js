@@ -17,14 +17,16 @@ test("template report names top fix", () => {
   assert.match(md, /README mentions deploy/);
 });
 test("review falls back to template without Ollama opt-in", async () => {
-  delete process.env.REVIEWER_OLLAMA;
+  process.env.REVIEWER_OLLAMA = "";
   assert.match(await review(inspection, 1), /deterministic template/);
 });
 test("checkpoint round-trips and missing file is null", async () => {
   const dir = await mkdtemp(path.join(os.tmpdir(), "ns-ckpt-"));
   const file = path.join(dir, "checkpoint.json");
-  assert.equal(await loadCheckpoint(file), null);
+  assert.strictEqual(await loadCheckpoint(file), null);
   await saveCheckpoint(file, { round: 5, history: [] });
-  assert.equal((await loadCheckpoint(file)).round, 5);
+  const loaded = await loadCheckpoint(file);
+  assert.ok(loaded);
+  assert.strictEqual(loaded.round, 5);
   assert.match(await readFile(file, "utf8"), /"round": 5/);
 });

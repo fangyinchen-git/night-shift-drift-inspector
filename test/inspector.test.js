@@ -25,7 +25,8 @@ test("reports a missing script target until the file exists", async t => {
   await writeFile(path.join(dir, "package.json"), JSON.stringify({ scripts: { start: "node index.js" } }));
   await writeFile(path.join(dir, "README.md"), "npm start");
   const missing = (await inspectProject(dir)).findings.find(f => f.type === "script-target-missing");
-  assert.equal(missing?.severity, "high");
+  assert.ok(missing);
+  assert.strictEqual(missing.severity, "high");
   assert.match(missing.detail, /start/);
   assert.match(missing.detail, /index\.js/);
   await writeFile(path.join(dir, "index.js"), "");
@@ -38,7 +39,7 @@ test("fixture drift is found: missing deploy script, broken link, TODOs", async 
   assert.ok(types.includes("broken-link"));
   assert.ok(types.includes("todo-markers"));
   assert.ok(types.includes("undocumented-script")); // lint
-  assert.equal(r.summary.high, 1);
+  assert.strictEqual(r.summary.high, 1);
   assert.ok(r.todoCount >= 2);
   assert.deepEqual(r.dependencies, ["left-pad"]);
 });
