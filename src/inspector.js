@@ -1,16 +1,16 @@
 import { readFile, readdir, stat } from "node:fs/promises";
-import { existsSync } from "node:fs";
 import path from "node:path";
 
 const SKIP = new Set(["node_modules", ".git", "runs"]);
 
-async function walk(dir, base, out) {
+async function walk(dir, base, out, depth = 0) {
+  if (depth > 20) return out;
   let entries;
-  try { entries = await readdir(dir, { withFileTypes: true }); } catch { return out; }
+  try { entries = await readdir(dir, { withFileTypes: true }); } catch { /* unreadable directory: skip it */ return out; }
   for (const e of entries) {
     if (SKIP.has(e.name)) continue;
     const full = path.join(dir, e.name);
-    if (e.isDirectory()) await walk(full, base, out);
+    if (e.isDirectory()) await walk(full, base, out, depth + 1);
     else if (/\.(md|js|mjs|ts|json|txt)$/.test(e.name)) out.push(path.relative(base, full));
   }
   return out;
@@ -18,16 +18,16 @@ async function walk(dir, base, out) {
 
 export function extractReadmeCommands(readme) {
   const cmds = new Set();
-  for (const m of readme.matchAll(/\bnpm\s+(?:run\s+)?([a-zA-Z][\w:-]*)/g)) {
-    if (!["install", "ci", "init", "exec"].includes(m[1])) cmds.add(m[1]);
+  for (const m of readme.matchAll(/\bnpm[ \t]+run[ \t]+([A-Za-z][\w:-]*)/g)) cmds.add(m[1]);
+  for (const m of readme.matchAll(/\bnpm[ \t]+([A-Za-z][\w:-]*)/g)) {
+    if (!["install", "ci", "init", "exec", "run"].includes(m[1])) cmds.add(m[1]);
   }
-  for (const m of readme.matchAll(/\bnpm\s+test\b/g)) cmds.add("test");
-  return [...cmds].sort();
+  return [...cmds].sort((a, b) => a.localeCompare(b));
 }
 
 export function extractLinks(readme) {
   const links = [];
-  for (const m of readme.matchAll(/\[[^\]]*\]\(([^)\s]+)\)/g)) links.push(m[1]);
+  for (const m of readme.matchAll(/\[[^\]\n]*\]\(([^)\s]+)\)/g)) links.push(m[1]);
   return links;
 }
 
@@ -52,7 +52,8 @@ export async function inspectProject(targetDir) {
   try { readme = await readFile(path.join(targetDir, "README.md"), "utf8"); }
   catch { findings.push({ type: "missing-readme", severity: "high", detail: "README.md not found" }); }
 
-  const scripts = pkg?.scripts ? Object.keys(pkg.scripts).sort() : [];
+  const scriptMap = pkg?.scripts && typeof pkg.scripts === "object" ? pkg.scripts : {};
+  const scripts = Object.keys(scriptMap).sort((a, b) => a.localeCompare(b));
   const documented = extractReadmeCommands(readme);
   for (const c of documented) if (!scripts.includes(c))
     findings.push({ type: "documented-script-missing", severity: "high", detail: `README mentions "npm ${c}" but package.json has no "${c}" script` });
@@ -60,7 +61,7 @@ export async function inspectProject(targetDir) {
     findings.push({ type: "undocumented-script", severity: "low", detail: `package.json script "${s}" is not mentioned in README` });
 
   for (const s of scripts) {
-    for (const ref of extractScriptFileRefs(pkg.scripts[s])) {
+    for (const ref of extractScriptFileRefs(scriptMap[s])) {
       const file = await stat(path.join(targetDir, ref)).catch(() => null);
       if (!file?.isFile())
         findings.push({ type: "script-target-missing", severity: "high", detail: `package.json script "${s}" references missing file: ${ref}` });
@@ -70,7 +71,8 @@ export async function inspectProject(targetDir) {
   for (const link of extractLinks(readme)) {
     if (/^(https?:|mailto:|#)/.test(link)) continue;
     const clean = link.split("#")[0];
-    if (clean && !existsSync(path.join(targetDir, clean)))
+    const target = clean ? await stat(path.join(targetDir, clean)).catch(() => null) : null;
+    if (clean && !target)
       findings.push({ type: "broken-link", severity: "medium", detail: `README link target missing: ${link}` });
   }
 
@@ -85,7 +87,8 @@ export async function inspectProject(targetDir) {
   }
   if (todoCount) findings.push({ type: "todo-markers", severity: "low", detail: `${todoCount} TODO/FIXME marker(s) in ${todoFiles.length} file(s)` });
 
-  const dependencies = Object.keys(pkg?.dependencies || {}).sort();
+  const depMap = pkg?.dependencies && typeof pkg.dependencies === "object" ? pkg.dependencies : {};
+  const dependencies = Object.keys(depMap).sort((a, b) => a.localeCompare(b));
   const sev = { high: 0, medium: 1, low: 2 };
   findings.sort((a, b) => sev[a.severity] - sev[b.severity] || a.detail.localeCompare(b.detail));
   return {

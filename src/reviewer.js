@@ -2,18 +2,18 @@ export function templateReport(inspection, round) {
   const top = inspection.findings.slice(0, 3);
   const lines = [
     `# Morning report — round ${round}`,
-    ``,
+    "",
     `Inspected \`${inspection.target}\` at ${inspection.inspectedAt}.`,
     `Files scanned: ${inspection.filesScanned}. Scripts: ${inspection.scripts.join(", ") || "(none)"}.`,
     `Findings: ${inspection.summary.high} high, ${inspection.summary.medium} medium, ${inspection.summary.low} low.`,
-    ``, `## Fix first`,
+    "", "## Fix first",
   ];
-  if (!top.length) lines.push(`- Nothing. README and scripts agree.`);
+  if (!top.length) lines.push("- Nothing. README and scripts agree.");
   for (const f of top) lines.push(`- [${f.severity}] ${f.detail}`);
-  lines.push(``, `## All findings`);
+  lines.push("", "## All findings");
   for (const f of inspection.findings) lines.push(`- [${f.severity}] (${f.type}) ${f.detail}`);
-  if (!inspection.findings.length) lines.push(`- None.`);
-  lines.push(``, `_Reviewer mode: deterministic template (model fallback)._`);
+  if (!inspection.findings.length) lines.push("- None.");
+  lines.push("", "_Reviewer mode: deterministic template (model fallback)._");
   return lines.join("\n") + "\n";
 }
 

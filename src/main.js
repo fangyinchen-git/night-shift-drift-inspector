@@ -16,5 +16,10 @@ const maxRounds = args.includes("--once") ? 1 : Number(arg("--rounds", "Infinity
 const resume = args.includes("--resume");
 
 console.log(`[main] target=${targetDir} runs=${runsDir} intervalMs=${intervalMs} resume=${resume} pid=${process.pid} at=${new Date().toISOString()}`);
-const state = await patrol({ targetDir, runsDir, intervalMs, maxRounds, resume });
-console.log(`[main] finished rounds=${state.round} at=${new Date().toISOString()}`);
+try {
+  const state = await patrol({ targetDir, runsDir, intervalMs, maxRounds, resume });
+  console.log(`[main] finished rounds=${state.round} at=${new Date().toISOString()}`);
+} catch (error) {
+  console.error(`[main] patrol failed: ${error instanceof Error ? error.message : String(error)}`);
+  process.exitCode = 1;
+}

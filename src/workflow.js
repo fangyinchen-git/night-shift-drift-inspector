@@ -48,24 +48,27 @@ export async function runRound({ app, inspectTool, targetDir, runsDir, state }) 
     reportFile: `morning-report-round-${round}.md`,
   };
   await appendFile(path.join(runsDir, "rounds.jsonl"), JSON.stringify(entry) + "\n");
-  const next = { ...state, round, lastRoundAt: finishedAt, lastSummary: inspection.summary, history: [...state.history, entry] };
+  const next = { ...state, round, lastRoundAt: finishedAt, lastSummary: inspection.summary, history: [...(Array.isArray(state.history) ? state.history : []), entry] };
   await saveCheckpoint(path.join(runsDir, "checkpoint.json"), next);
   return next;
 }
 
 export async function patrol({ targetDir, runsDir, intervalMs = 15 * 60 * 1000, maxRounds = Infinity, resume = false, log = console.log }) {
   await mkdir(runsDir, { recursive: true });
+  const safeIntervalMs = Number.isFinite(intervalMs) && intervalMs > 0 ? Math.min(intervalMs, 2147483647) : 15 * 60 * 1000;
+  const safeMaxRounds = maxRounds === Infinity || (Number.isFinite(maxRounds) && maxRounds > 0) ? maxRounds : Infinity;
   let state = resume ? await loadCheckpoint(path.join(runsDir, "checkpoint.json")) : null;
+  if (state && (!Number.isFinite(state.round) || state.round < 0)) state = null;
   if (state) log(`[patrol] resuming from checkpoint at round ${state.round} (started ${state.startedAt})`);
   else state = { round: 0, startedAt: new Date().toISOString(), target: targetDir, history: [] };
   await saveCheckpoint(path.join(runsDir, "checkpoint.json"), state);
   const { app, inspectTool } = await createAgents(targetDir);
   let done = 0;
-  while (done < maxRounds) {
+  while (done < safeMaxRounds) {
     state = await runRound({ app, inspectTool, targetDir, runsDir, state });
-    done++;
+    done += 1;
     log(`[patrol] round ${state.round} done at ${state.lastRoundAt} summary=${JSON.stringify(state.lastSummary)}`);
-    if (done < maxRounds) await new Promise(r => setTimeout(r, intervalMs));
+    if (done < safeMaxRounds) await new Promise(resolve => setTimeout(resolve, safeIntervalMs));
   }
   return state;
 }
