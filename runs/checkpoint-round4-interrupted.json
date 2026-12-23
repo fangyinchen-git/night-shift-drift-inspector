@@ -1,0 +1,73 @@
+{
+  "round": 4,
+  "startedAt": "2026-12-22T07:12:06.459Z",
+  "target": "/home/hatch/workspace/night-shift/app",
+  "history": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-22T07:12:08.658Z",
+      "finishedAt": "2026-12-22T07:12:08.719Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_9b519d1c-1f24-47d0-821a-e594c6d1eca3",
+      "reviewerRunId": "run_c94a3b07-fc47-43c2-8b2e-32aa43fd8d34",
+      "reportFile": "morning-report-round-1.md"
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-22T07:27:08.798Z",
+      "finishedAt": "2026-12-22T07:27:08.861Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_7ba0b0e3-13d0-4ebf-add8-53651d6152a0",
+      "reviewerRunId": "run_094c323e-5ec2-4139-90fe-99d6fa5a94be",
+      "reportFile": "morning-report-round-2.md"
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-22T07:42:08.874Z",
+      "finishedAt": "2026-12-22T07:42:08.904Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_e69917b9-ea2e-4576-ad2c-fc53631ca8ed",
+      "reviewerRunId": "run_3cfca8d8-3937-42d1-b753-50b0c624deef",
+      "reportFile": "morning-report-round-3.md"
+    },
+    {
+      "round": 4,
+      "startedAt": "2026-12-22T07:57:09.053Z",
+      "finishedAt": "2026-12-22T07:57:09.103Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_952a9e66-3734-4d98-b110-ffb81408cd0b",
+      "reviewerRunId": "run_3b0f6986-eea2-4df8-b9b9-1e421022a675",
+      "reportFile": "morning-report-round-4.md"
+    }
+  ],
+  "lastRoundAt": "2026-12-22T07:57:09.103Z",
+  "lastSummary": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  }
+}

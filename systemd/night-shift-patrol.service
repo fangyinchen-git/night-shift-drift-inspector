@@ -1,0 +1,20 @@
+[Unit]
+Description=Night Shift drift inspector patrol (Omega two-agent, >=6h continuous run)
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hatch/workspace/night-shift/app
+ExecStart=/usr/bin/node /home/hatch/workspace/night-shift/app/src/main.js --target /home/hatch/workspace/night-shift/app --runs /home/hatch/workspace/night-shift/app/runs --interval-ms 900000 --resume --rounds 25
+Restart=on-failure
+RestartSec=5
+Environment=OMEGA_TELEMETRY=0
+Environment=DO_NOT_TRACK=1
+Environment=OMEGA_OFFLINE=1
+Environment=OMEGA_FI_TRACING=off
+StandardOutput=append:/home/hatch/workspace/night-shift/app/runs/patrol.log
+StandardError=append:/home/hatch/workspace/night-shift/app/runs/patrol.log
+
+[Install]
+WantedBy=multi-user.target

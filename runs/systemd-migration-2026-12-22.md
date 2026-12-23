@@ -1,0 +1,13 @@
+# systemd migration 2026-12-22
+- Unit: night-shift-patrol.service (Restart=always, RestartSec=10, enabled)
+- Installed: /etc/systemd/system/night-shift-patrol.service
+- Workspace copy (reinstall after VM replacement): ~/workspace/night-shift/app/systemd/night-shift-patrol.service
+- ExecStart: /usr/bin/node /home/hatch/workspace/night-shift/app/src/main.js --target /home/hatch/workspace/night-shift/app --runs /home/hatch/workspace/night-shift/app/runs --interval-ms 900000 --resume
+- State/log: runs/checkpoint.json, runs/rounds.jsonl, runs/patrol.log (append)
+- Migrated 2026-12-22T14:11:55Z (22:11 Taipei), resumed round 14 -> round 15
+- Auto-restart verified: kill -9 MainPID 2181 at 14:12:06Z, systemd restarted pid 2222 at 14:12:16Z (NRestarts=1), round 16 done 14:12:20Z
+- checkpoint startedAt unchanged: 2026-12-22T07:12:06.459Z
+- Watchdog cron (20m) retained untouched as backstop
+- VM restart 2026-12-22T15:19Z killed patrol after round 20 (15:12Z) and lost /etc unit; watchdog reinstalled unit from workspace copy at 15:23Z, now --rounds 25 + Restart=on-failure (clean finish will not restart), pid 1951, round 21 done 15:23:22Z, expected round 45 / [main] finished 2026-12-22T21:23Z = 2026-12-23 05:23 Asia/Taipei (continuous 6h segment).
+- 2026-12-22T17:04Z root cause confirmed: VM replaced 15:27Z wiped /etc unit; watchdog setsid/nohup restarts (rounds 21-26) were killed by session cleanup before next round. Fix: systemd service reinstalled from persistent workspace copy, Restart=on-failure RestartSec=5 StartLimitIntervalSec=0, enabled. Persistent copies: app/systemd/night-shift-patrol.service + ~/.config/systemd/user/; recovery script app/systemd/ensure-patrol.sh (idempotent reinstall+enable+start), watchdog cron updated to run it instead of nohup.
+- Verified 17:04Z: kill -9 MainPID 9923 -> systemd restarted pid 9971 in 5s, round 28 done. Simulated VM replacement (stop+disable+rm /etc unit) -> ensure-patrol.sh reinstalled, enabled, started pid 10077, round 29 done 17:04:57Z. Continuous segment from round 29, 25 rounds x 15m, expected round 54 finished ~2026-12-22T23:04Z (2026-12-23 07:04 Taipei), >=6h.

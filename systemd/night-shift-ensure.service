@@ -1,0 +1,8 @@
+[Unit]
+Description=Ensure Night Shift patrol survives VM replacement / process death
+
+[Service]
+Type=oneshot
+ExecStart=/home/hatch/workspace/night-shift/app/systemd/ensure-patrol.sh
+StandardOutput=null
+StandardError=journal

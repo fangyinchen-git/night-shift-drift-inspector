@@ -1,0 +1,19 @@
+{
+  "name": "night-shift-drift-inspector",
+  "version": "1.0.0",
+  "description": "Two-agent overnight README/script drift patrol built on Omega",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node src/main.js",
+    "once": "node src/main.js --once",
+    "resume": "node src/main.js --resume",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.8.3",
+    "@future-agi/omega-memory": "1.8.3",
+    "@future-agi/omega-sdk": "1.8.3"
+  }
+}

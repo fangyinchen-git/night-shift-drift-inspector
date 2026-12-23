@@ -1,0 +1,8 @@
+[main] target=/home/hatch/workspace/night-shift/app/fixtures/sample-project runs=/home/hatch/workspace/night-shift/app/runs-rehearsal intervalMs=2000 resume=false pid=2268 at=2026-12-22T07:11:44.887Z
+[patrol] round 1 done at 2026-12-22T07:11:47.219Z summary={"high":1,"medium":1,"low":2}
+[patrol] round 2 done at 2026-12-22T07:11:49.231Z summary={"high":1,"medium":1,"low":2}
+[patrol] round 3 done at 2026-12-22T07:11:51.243Z summary={"high":1,"medium":1,"low":2}
+[patrol] round 4 done at 2026-12-22T07:11:53.253Z summary={"high":1,"medium":1,"low":2}
+[patrol] round 5 done at 2026-12-22T07:11:55.267Z summary={"high":1,"medium":1,"low":2}
+[patrol] round 6 done at 2026-12-22T07:11:57.278Z summary={"high":1,"medium":1,"low":2}
+kill -9 pid=2268 then --resume continued rounds (see rounds.jsonl)

@@ -1,0 +1,1048 @@
+{
+  "round": 69,
+  "startedAt": "2026-12-22T07:12:06.459Z",
+  "target": "/home/hatch/workspace/night-shift/app",
+  "history": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-22T07:12:08.658Z",
+      "finishedAt": "2026-12-22T07:12:08.719Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_9b519d1c-1f24-47d0-821a-e594c6d1eca3",
+      "reviewerRunId": "run_c94a3b07-fc47-43c2-8b2e-32aa43fd8d34",
+      "reportFile": "morning-report-round-1.md"
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-22T07:27:08.798Z",
+      "finishedAt": "2026-12-22T07:27:08.861Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_7ba0b0e3-13d0-4ebf-add8-53651d6152a0",
+      "reviewerRunId": "run_094c323e-5ec2-4139-90fe-99d6fa5a94be",
+      "reportFile": "morning-report-round-2.md"
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-22T07:42:08.874Z",
+      "finishedAt": "2026-12-22T07:42:08.904Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_e69917b9-ea2e-4576-ad2c-fc53631ca8ed",
+      "reviewerRunId": "run_3cfca8d8-3937-42d1-b753-50b0c624deef",
+      "reportFile": "morning-report-round-3.md"
+    },
+    {
+      "round": 4,
+      "startedAt": "2026-12-22T07:57:09.053Z",
+      "finishedAt": "2026-12-22T07:57:09.103Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_952a9e66-3734-4d98-b110-ffb81408cd0b",
+      "reviewerRunId": "run_3b0f6986-eea2-4df8-b9b9-1e421022a675",
+      "reportFile": "morning-report-round-4.md"
+    },
+    {
+      "round": 5,
+      "startedAt": "2026-12-22T11:09:18.664Z",
+      "finishedAt": "2026-12-22T11:09:18.748Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_63bd5181-d517-4528-9234-f316fdbac9a8",
+      "reviewerRunId": "run_4c6c923f-952b-404e-a6d9-54622884b646",
+      "reportFile": "morning-report-round-5.md"
+    },
+    {
+      "round": 6,
+      "startedAt": "2026-12-22T11:21:39.648Z",
+      "finishedAt": "2026-12-22T11:21:39.712Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_111412db-3801-4866-9e79-ab03d59657e4",
+      "reviewerRunId": "run_ea2f8479-023f-4d14-8a3b-5c87ec2e7e3e",
+      "reportFile": "morning-report-round-6.md"
+    },
+    {
+      "round": 7,
+      "startedAt": "2026-12-22T11:41:50.101Z",
+      "finishedAt": "2026-12-22T11:41:50.173Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_813c9df8-ce32-45c1-a061-00a73802dc1e",
+      "reviewerRunId": "run_8632ebd9-3450-437c-a1fe-c073739cdbf8",
+      "reportFile": "morning-report-round-7.md"
+    },
+    {
+      "round": 8,
+      "startedAt": "2026-12-22T12:01:30.291Z",
+      "finishedAt": "2026-12-22T12:01:30.360Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_18df6baf-aeff-49b3-9c66-06df4bcbd041",
+      "reviewerRunId": "run_04409ef4-192e-420e-87e1-4f872b1be4b4",
+      "reportFile": "morning-report-round-8.md"
+    },
+    {
+      "round": 9,
+      "startedAt": "2026-12-22T12:21:20.416Z",
+      "finishedAt": "2026-12-22T12:21:20.484Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_2fee7ae1-dc0a-4269-9947-bc8a637ba4de",
+      "reviewerRunId": "run_88ad49e7-567d-4423-8f53-1224f06d6155",
+      "reportFile": "morning-report-round-9.md"
+    },
+    {
+      "round": 10,
+      "startedAt": "2026-12-22T12:41:38.798Z",
+      "finishedAt": "2026-12-22T12:41:38.868Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_53833cd7-2ac8-4eeb-90f2-5c6bcdf99197",
+      "reviewerRunId": "run_50a8350f-0a2b-48fd-8f94-921dd9fa83b6",
+      "reportFile": "morning-report-round-10.md"
+    },
+    {
+      "round": 11,
+      "startedAt": "2026-12-22T13:01:23.578Z",
+      "finishedAt": "2026-12-22T13:01:23.645Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_50fa62d5-5492-43ce-9abf-b0428b7b0fa8",
+      "reviewerRunId": "run_0bc03c5f-f95b-4728-a071-f8f28ab7d978",
+      "reportFile": "morning-report-round-11.md"
+    },
+    {
+      "round": 12,
+      "startedAt": "2026-12-22T13:21:14.452Z",
+      "finishedAt": "2026-12-22T13:21:14.520Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_ee99e5db-937c-4ea4-b097-6f126077e124",
+      "reviewerRunId": "run_7207bb72-fafb-44f9-b37e-4cf58b851de2",
+      "reportFile": "morning-report-round-12.md"
+    },
+    {
+      "round": 13,
+      "startedAt": "2026-12-22T13:41:59.892Z",
+      "finishedAt": "2026-12-22T13:41:59.967Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_fbfaa10f-5b37-49c2-9cec-0ee7c9cde77d",
+      "reviewerRunId": "run_e6334eb2-ff57-443b-98e5-042673c59cca",
+      "reportFile": "morning-report-round-13.md"
+    },
+    {
+      "round": 14,
+      "startedAt": "2026-12-22T14:01:19.425Z",
+      "finishedAt": "2026-12-22T14:01:19.498Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_8a00ca12-9ae6-4ff7-a159-638b89657663",
+      "reviewerRunId": "run_a2a27325-c770-4063-8ddd-bd44393df62e",
+      "reportFile": "morning-report-round-14.md"
+    },
+    {
+      "round": 15,
+      "startedAt": "2026-12-22T14:11:59.834Z",
+      "finishedAt": "2026-12-22T14:11:59.907Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_6f792e3b-8fd1-4184-ab00-88845b903bee",
+      "reviewerRunId": "run_b3cc82b1-e824-4d5c-a7ba-da835a4fc8d8",
+      "reportFile": "morning-report-round-15.md"
+    },
+    {
+      "round": 16,
+      "startedAt": "2026-12-22T14:12:20.196Z",
+      "finishedAt": "2026-12-22T14:12:20.259Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_1856cb91-2758-411d-9af6-0fc412c0dd8b",
+      "reviewerRunId": "run_86cc8be7-bd81-4bca-8016-b456a8154ea1",
+      "reportFile": "morning-report-round-16.md"
+    },
+    {
+      "round": 17,
+      "startedAt": "2026-12-22T14:27:20.419Z",
+      "finishedAt": "2026-12-22T14:27:20.486Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_871b723e-c29e-4c87-840a-e3032c9e5830",
+      "reviewerRunId": "run_bfc532cf-f1af-41c2-9a18-e6783ade059b",
+      "reportFile": "morning-report-round-17.md"
+    },
+    {
+      "round": 18,
+      "startedAt": "2026-12-22T14:42:20.597Z",
+      "finishedAt": "2026-12-22T14:42:20.623Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_f84301df-758e-4d09-8ca5-a42ad99b894e",
+      "reviewerRunId": "run_540be045-b7f1-4784-802b-f0b90a81fab0",
+      "reportFile": "morning-report-round-18.md"
+    },
+    {
+      "round": 19,
+      "startedAt": "2026-12-22T14:57:20.686Z",
+      "finishedAt": "2026-12-22T14:57:20.751Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_940ecd2f-089c-482a-b7fd-2b30f6b6f6cb",
+      "reviewerRunId": "run_f63a531b-c5a7-4b00-8383-1a5198a91b5b",
+      "reportFile": "morning-report-round-19.md"
+    },
+    {
+      "round": 20,
+      "startedAt": "2026-12-22T15:12:20.909Z",
+      "finishedAt": "2026-12-22T15:12:20.952Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_5a4c960d-a754-4025-8367-a109c1ec58b9",
+      "reviewerRunId": "run_644d9bdc-4686-40d8-8f2c-d9473868d7fc",
+      "reportFile": "morning-report-round-20.md"
+    },
+    {
+      "round": 21,
+      "startedAt": "2026-12-22T15:23:22.021Z",
+      "finishedAt": "2026-12-22T15:23:22.108Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_5495f729-3b0c-4591-ae51-1c43a420c53b",
+      "reviewerRunId": "run_3c5d11c3-a84a-4849-b078-abfef03fc5fa",
+      "reportFile": "morning-report-round-21.md"
+    },
+    {
+      "round": 22,
+      "startedAt": "2026-12-22T15:41:27.801Z",
+      "finishedAt": "2026-12-22T15:41:27.881Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_34a5daeb-a05e-4989-9333-fe6dcceaa61a",
+      "reviewerRunId": "run_b5303721-8fc6-4ee9-932e-0e9df5763261",
+      "reportFile": "morning-report-round-22.md"
+    },
+    {
+      "round": 23,
+      "startedAt": "2026-12-22T16:01:26.333Z",
+      "finishedAt": "2026-12-22T16:01:26.406Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_017d2b78-21b9-42a8-99b0-09acc68a1cf4",
+      "reviewerRunId": "run_e83a8ce8-bcac-4081-a9b5-2393c727d2b1",
+      "reportFile": "morning-report-round-23.md"
+    },
+    {
+      "round": 24,
+      "startedAt": "2026-12-22T16:21:14.526Z",
+      "finishedAt": "2026-12-22T16:21:14.636Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_a921d7e7-bf29-4b88-ae4d-11670acd7bc6",
+      "reviewerRunId": "run_88dba909-d766-4f65-90c7-0152eaae8cfd",
+      "reportFile": "morning-report-round-24.md"
+    },
+    {
+      "round": 25,
+      "startedAt": "2026-12-22T16:41:22.297Z",
+      "finishedAt": "2026-12-22T16:41:22.375Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_e602bb29-ab84-4617-a859-be73d3103c1c",
+      "reviewerRunId": "run_4f45acc9-809b-404e-a0aa-903b16678d95",
+      "reportFile": "morning-report-round-25.md"
+    },
+    {
+      "round": 26,
+      "startedAt": "2026-12-22T17:01:21.454Z",
+      "finishedAt": "2026-12-22T17:01:21.539Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_d0f9bcc0-9816-46f8-94f3-4461dd22de16",
+      "reviewerRunId": "run_45f520ed-f728-4e69-a460-60c3f27cd8c1",
+      "reportFile": "morning-report-round-26.md"
+    },
+    {
+      "round": 27,
+      "startedAt": "2026-12-22T17:04:22.061Z",
+      "finishedAt": "2026-12-22T17:04:22.140Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_47b21cc4-a293-4b66-b5f4-777f2433f126",
+      "reviewerRunId": "run_4d8f6a2d-c133-42a7-bc0c-f83432610a0d",
+      "reportFile": "morning-report-round-27.md"
+    },
+    {
+      "round": 28,
+      "startedAt": "2026-12-22T17:04:41.240Z",
+      "finishedAt": "2026-12-22T17:04:41.370Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_91ff66da-57a1-40e3-aa4a-a68694e0af4e",
+      "reviewerRunId": "run_8652cf1b-16fd-4b7d-bf7e-0771ce46bea1",
+      "reportFile": "morning-report-round-28.md"
+    },
+    {
+      "round": 29,
+      "startedAt": "2026-12-22T17:04:57.095Z",
+      "finishedAt": "2026-12-22T17:04:57.160Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_41b630c7-8207-4f23-8bfd-729b161ec7dc",
+      "reviewerRunId": "run_62102076-8e8c-483b-9a9e-7d80cf6e6289",
+      "reportFile": "morning-report-round-29.md"
+    },
+    {
+      "round": 30,
+      "startedAt": "2026-12-22T17:21:19.606Z",
+      "finishedAt": "2026-12-22T17:21:19.706Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_c9262325-241f-4300-9450-8be621434c7f",
+      "reviewerRunId": "run_abdcb370-6131-4e66-b3eb-db9752d490d6",
+      "reportFile": "morning-report-round-30.md"
+    },
+    {
+      "round": 31,
+      "startedAt": "2026-12-22T17:41:25.486Z",
+      "finishedAt": "2026-12-22T17:41:25.615Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_7b6630c0-6076-4a19-be67-ae878c44db77",
+      "reviewerRunId": "run_9a6152e1-2f13-41e7-a6d6-bd029785df06",
+      "reportFile": "morning-report-round-31.md"
+    },
+    {
+      "round": 32,
+      "startedAt": "2026-12-22T17:45:18.906Z",
+      "finishedAt": "2026-12-22T17:45:19.023Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_edadbb14-c3fa-4339-8adc-7478bcab7e77",
+      "reviewerRunId": "run_c5c08a57-23c4-43b0-9027-ae72bc324769",
+      "reportFile": "morning-report-round-32.md"
+    },
+    {
+      "round": 33,
+      "startedAt": "2026-12-22T18:00:19.112Z",
+      "finishedAt": "2026-12-22T18:00:19.139Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_2303cb1d-0a97-4e6e-8c06-09a1992d5343",
+      "reviewerRunId": "run_fbf4928b-8af6-4c5b-ba47-f9365f6ac3ad",
+      "reportFile": "morning-report-round-33.md"
+    },
+    {
+      "round": 34,
+      "startedAt": "2026-12-22T18:21:08.208Z",
+      "finishedAt": "2026-12-22T18:21:08.339Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_277c1753-fd55-4693-be01-efe311aed80e",
+      "reviewerRunId": "run_5a74ad89-230f-4b1f-9117-e6a3b80adc25",
+      "reportFile": "morning-report-round-34.md"
+    },
+    {
+      "round": 35,
+      "startedAt": "2026-12-22T18:41:20.341Z",
+      "finishedAt": "2026-12-22T18:41:20.453Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_4deef401-d121-4342-8b2a-7f2e8924748c",
+      "reviewerRunId": "run_f720bef4-2afa-4821-b9c0-08789c108a4e",
+      "reportFile": "morning-report-round-35.md"
+    },
+    {
+      "round": 36,
+      "startedAt": "2026-12-22T19:01:05.248Z",
+      "finishedAt": "2026-12-22T19:01:05.367Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_eb0774c4-cd87-4963-b0d9-a5d0d3766f2e",
+      "reviewerRunId": "run_3c247ccc-f728-4785-9538-7751133cc429",
+      "reportFile": "morning-report-round-36.md"
+    },
+    {
+      "round": 37,
+      "startedAt": "2026-12-22T19:21:12.759Z",
+      "finishedAt": "2026-12-22T19:21:12.900Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_e4ce52ec-e624-4e83-83f0-2d8a33465f14",
+      "reviewerRunId": "run_6fc182b2-a055-4b26-9852-d9aa3fc4f35e",
+      "reportFile": "morning-report-round-37.md"
+    },
+    {
+      "round": 38,
+      "startedAt": "2026-12-22T19:41:05.057Z",
+      "finishedAt": "2026-12-22T19:41:05.190Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_27fd8def-5d74-4ee8-85ea-4c38105321fc",
+      "reviewerRunId": "run_5e28d124-5459-4d5d-990f-5a20d3939a79",
+      "reportFile": "morning-report-round-38.md"
+    },
+    {
+      "round": 39,
+      "startedAt": "2026-12-22T20:01:12.863Z",
+      "finishedAt": "2026-12-22T20:01:12.986Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_0900dfd6-a92d-4650-86bd-b843e66787eb",
+      "reviewerRunId": "run_50baae96-a86d-4294-abae-a859bd552ec6",
+      "reportFile": "morning-report-round-39.md"
+    },
+    {
+      "round": 40,
+      "startedAt": "2026-12-22T20:21:15.988Z",
+      "finishedAt": "2026-12-22T20:21:16.140Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_8e9e7839-afbf-4b50-a610-b8fbc01288c2",
+      "reviewerRunId": "run_16bfffb0-8cff-4e77-b272-7e1fb7284fbf",
+      "reportFile": "morning-report-round-40.md"
+    },
+    {
+      "round": 41,
+      "startedAt": "2026-12-22T20:41:15.271Z",
+      "finishedAt": "2026-12-22T20:41:15.336Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_7be6a9be-d895-4dd2-b60b-9c16ac103e99",
+      "reviewerRunId": "run_a34acb53-c35c-43a5-96f1-af23e9c13f4c",
+      "reportFile": "morning-report-round-41.md"
+    },
+    {
+      "round": 42,
+      "startedAt": "2026-12-22T21:01:18.360Z",
+      "finishedAt": "2026-12-22T21:01:18.490Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_f795f367-6c1d-4454-976b-b47fdf9b193e",
+      "reviewerRunId": "run_49613f3d-4d5c-4188-9470-fdb94ee60dd4",
+      "reportFile": "morning-report-round-42.md"
+    },
+    {
+      "round": 43,
+      "startedAt": "2026-12-22T21:21:12.692Z",
+      "finishedAt": "2026-12-22T21:21:12.820Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_404e952d-8dff-4c96-a764-4c88d0d776ae",
+      "reviewerRunId": "run_d199dcf2-7912-4a9f-b7c0-a3280ecddf81",
+      "reportFile": "morning-report-round-43.md"
+    },
+    {
+      "round": 44,
+      "startedAt": "2026-12-22T21:41:14.094Z",
+      "finishedAt": "2026-12-22T21:41:14.245Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_820aeca7-e317-4535-bd20-5becb9549b89",
+      "reviewerRunId": "run_50a62fb3-3816-4aac-a7a2-e0cc426a16a8",
+      "reportFile": "morning-report-round-44.md"
+    },
+    {
+      "round": 45,
+      "startedAt": "2026-12-22T22:01:33.766Z",
+      "finishedAt": "2026-12-22T22:01:33.877Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_3563d51e-fa15-4def-9bcd-de526254c961",
+      "reviewerRunId": "run_131d7a0d-9bcb-404b-880e-54f382d335b6",
+      "reportFile": "morning-report-round-45.md"
+    },
+    {
+      "round": 46,
+      "startedAt": "2026-12-22T22:21:30.873Z",
+      "finishedAt": "2026-12-22T22:21:30.981Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_b73f494e-1986-478c-9294-12292ff0d1cf",
+      "reviewerRunId": "run_1edf4fcb-8264-42d2-b4ba-e2cf7bd4a7bb",
+      "reportFile": "morning-report-round-46.md"
+    },
+    {
+      "round": 47,
+      "startedAt": "2026-12-22T22:41:14.838Z",
+      "finishedAt": "2026-12-22T22:41:14.936Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_fcfb5ca8-0012-411d-b971-6ea8a6d1ea59",
+      "reviewerRunId": "run_b4e0e498-d2eb-4ecd-b2ef-1698af856ebd",
+      "reportFile": "morning-report-round-47.md"
+    },
+    {
+      "round": 48,
+      "startedAt": "2026-12-22T23:01:14.876Z",
+      "finishedAt": "2026-12-22T23:01:15.010Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_86716655-7f97-47fc-8514-edaa72b973b8",
+      "reviewerRunId": "run_f97de7a9-6923-4959-b68c-012cd8cfef8a",
+      "reportFile": "morning-report-round-48.md"
+    },
+    {
+      "round": 49,
+      "startedAt": "2026-12-22T23:21:37.453Z",
+      "finishedAt": "2026-12-22T23:21:37.579Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_2608cf47-1e54-4718-bc4a-948cffafb5af",
+      "reviewerRunId": "run_c5c7ea1c-77a7-414b-9525-388e4e938f56",
+      "reportFile": "morning-report-round-49.md"
+    },
+    {
+      "round": 50,
+      "startedAt": "2026-12-22T23:41:09.955Z",
+      "finishedAt": "2026-12-22T23:41:10.057Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_f7aed7fe-e608-455b-9be7-615a32a3ad84",
+      "reviewerRunId": "run_17499b03-7d40-45b1-ba3d-eb9b9fc891e7",
+      "reportFile": "morning-report-round-50.md"
+    },
+    {
+      "round": 51,
+      "startedAt": "2026-12-22T23:56:10.180Z",
+      "finishedAt": "2026-12-22T23:56:10.222Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_ae73c8a4-7948-4ec0-a49f-9584fbd881c4",
+      "reviewerRunId": "run_9f2e112f-9576-47b2-81b4-53256972f8d5",
+      "reportFile": "morning-report-round-51.md"
+    },
+    {
+      "round": 52,
+      "startedAt": "2026-12-23T00:21:36.183Z",
+      "finishedAt": "2026-12-23T00:21:36.368Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_fcdac8d6-7b87-4089-a259-9fc4a80d88a8",
+      "reviewerRunId": "run_1aafda61-d4af-4fe1-b1ee-507f555e18c0",
+      "reportFile": "morning-report-round-52.md"
+    },
+    {
+      "round": 53,
+      "startedAt": "2026-12-23T00:36:36.494Z",
+      "finishedAt": "2026-12-23T00:36:36.551Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_c95d1bb0-9b13-4bfd-9a07-cf2b5ae4ed75",
+      "reviewerRunId": "run_a9869be9-23bd-4a25-aa45-28f9b59f2681",
+      "reportFile": "morning-report-round-53.md"
+    },
+    {
+      "round": 54,
+      "startedAt": "2026-12-23T01:01:31.399Z",
+      "finishedAt": "2026-12-23T01:01:31.538Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_8ab6f84c-f7af-4099-a574-a5893dae2c7b",
+      "reviewerRunId": "run_0e9afdd6-fd02-4ca9-9682-be9e1e553380",
+      "reportFile": "morning-report-round-54.md"
+    },
+    {
+      "round": 55,
+      "startedAt": "2026-12-23T01:16:31.639Z",
+      "finishedAt": "2026-12-23T01:16:31.693Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_404cb724-b3e1-4afa-a0d0-f40eb77c189a",
+      "reviewerRunId": "run_990455d8-8c04-4a4c-b30e-4329169488f1",
+      "reportFile": "morning-report-round-55.md"
+    },
+    {
+      "round": 56,
+      "startedAt": "2026-12-23T01:31:31.784Z",
+      "finishedAt": "2026-12-23T01:31:31.876Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_47741da7-76b6-4a25-9672-c88a75074df9",
+      "reviewerRunId": "run_da736382-a7d1-4dba-847d-d780d107ee96",
+      "reportFile": "morning-report-round-56.md"
+    },
+    {
+      "round": 57,
+      "startedAt": "2026-12-23T01:41:21.477Z",
+      "finishedAt": "2026-12-23T01:41:21.636Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_b1cd0267-36c0-41d4-a27d-6cce928bfafe",
+      "reviewerRunId": "run_37080767-80ef-48d0-9efd-3c771fc433c2",
+      "reportFile": "morning-report-round-57.md"
+    },
+    {
+      "round": 58,
+      "startedAt": "2026-12-23T02:01:10.608Z",
+      "finishedAt": "2026-12-23T02:01:10.716Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_6db751e9-b853-478f-8765-53725b42a131",
+      "reviewerRunId": "run_6655d14e-1ebf-428b-8d22-697c80bbb5de",
+      "reportFile": "morning-report-round-58.md"
+    },
+    {
+      "round": 59,
+      "startedAt": "2026-12-23T02:21:09.363Z",
+      "finishedAt": "2026-12-23T02:21:09.466Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_16a589f2-3518-4859-983b-2f86a1da6122",
+      "reviewerRunId": "run_e9ffefc6-3a22-4240-8100-d97feffc6a64",
+      "reportFile": "morning-report-round-59.md"
+    },
+    {
+      "round": 60,
+      "startedAt": "2026-12-23T02:41:12.066Z",
+      "finishedAt": "2026-12-23T02:41:12.224Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_a65853c7-202c-40f0-9d37-5de36a34c483",
+      "reviewerRunId": "run_7a139361-e7e7-4cd9-9196-339140b21a5a",
+      "reportFile": "morning-report-round-60.md"
+    },
+    {
+      "round": 61,
+      "startedAt": "2026-12-23T02:56:12.374Z",
+      "finishedAt": "2026-12-23T02:56:12.467Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_7a32ebbc-f876-4cf9-a941-fd6ef4399659",
+      "reviewerRunId": "run_ff01f158-3754-47a5-a522-969b85fb9248",
+      "reportFile": "morning-report-round-61.md"
+    },
+    {
+      "round": 62,
+      "startedAt": "2026-12-23T03:21:19.532Z",
+      "finishedAt": "2026-12-23T03:21:19.702Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_dd76797e-59cc-486f-95cc-09f2df22e71d",
+      "reviewerRunId": "run_8833fbc9-7c5d-4248-ac40-f5853afe97ee",
+      "reportFile": "morning-report-round-62.md"
+    },
+    {
+      "round": 63,
+      "startedAt": "2026-12-23T03:41:16.790Z",
+      "finishedAt": "2026-12-23T03:41:16.889Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_66089052-774a-4d12-b60b-92c72880cbae",
+      "reviewerRunId": "run_e4e46ef5-8455-422d-9a88-7e028807e4ca",
+      "reportFile": "morning-report-round-63.md"
+    },
+    {
+      "round": 64,
+      "startedAt": "2026-12-23T03:56:16.929Z",
+      "finishedAt": "2026-12-23T03:56:17.001Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_a2af0bc8-dfe7-493b-a05a-7d9d3d8f713b",
+      "reviewerRunId": "run_0ccd4eff-3b47-4264-8e1a-4422cea75fa1",
+      "reportFile": "morning-report-round-64.md"
+    },
+    {
+      "round": 65,
+      "startedAt": "2026-12-23T04:21:08.578Z",
+      "finishedAt": "2026-12-23T04:21:08.661Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_aab356c0-0540-4979-bfdd-ec7d86e5d81a",
+      "reviewerRunId": "run_8f467673-7109-4114-bbe3-24a427c91b21",
+      "reportFile": "morning-report-round-65.md"
+    },
+    {
+      "round": 66,
+      "startedAt": "2026-12-23T04:36:08.769Z",
+      "finishedAt": "2026-12-23T04:36:08.846Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_da7fff9e-ddc5-443a-9fd4-3ba1471cf069",
+      "reviewerRunId": "run_3e4f5944-e1d5-4bb4-a82c-dc957e5d053e",
+      "reportFile": "morning-report-round-66.md"
+    },
+    {
+      "round": 67,
+      "startedAt": "2026-12-23T04:51:09.000Z",
+      "finishedAt": "2026-12-23T04:51:09.061Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_a7503fca-73a5-4afa-a36e-3ce2adcc3484",
+      "reviewerRunId": "run_0d75d7d6-972a-450d-a02f-641ac45dbefc",
+      "reportFile": "morning-report-round-67.md"
+    },
+    {
+      "round": 68,
+      "startedAt": "2026-12-23T05:06:09.266Z",
+      "finishedAt": "2026-12-23T05:06:09.348Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_a95c5ab6-0150-4fb5-ad7f-81daf5520391",
+      "reviewerRunId": "run_2fbbbe76-0c72-41ea-b181-d96aa421c555",
+      "reportFile": "morning-report-round-68.md"
+    },
+    {
+      "round": 69,
+      "startedAt": "2026-12-23T05:21:09.520Z",
+      "finishedAt": "2026-12-23T05:21:09.578Z",
+      "target": "/home/hatch/workspace/night-shift/app",
+      "summary": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "findings": 1,
+      "inspectorRunId": "run_d33e10f4-7761-4009-9022-3bfaa7152124",
+      "reviewerRunId": "run_e8209f9e-2d18-4c02-bc03-90fb7ca12358",
+      "reportFile": "morning-report-round-69.md"
+    }
+  ],
+  "lastRoundAt": "2026-12-23T05:21:09.578Z",
+  "lastSummary": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  }
+}
